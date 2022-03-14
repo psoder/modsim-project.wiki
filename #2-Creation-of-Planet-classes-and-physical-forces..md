@@ -72,6 +72,28 @@ foreach (Planet p1 in planets)
 ```
 This result in all of the planets accelerating towards the sun.
 
-### Setting the initial velocity to get a orbit.
+## Setting the initial velocity to get a orbit.
 
-In order to not have a 
+### Step 1 - Theory of the almighty orbital velocity
+
+In order to achieve the oribatal velocity of the planets one can go about this in multiple ways. Either by using approximation and calculate the velocity with the help of for example rungekutta4 or (this project chosen method) by initializing and calculating a perpendicular velocity in comparison to the sun. By doing the latter and applying the gravitational force as a centrifugal force we know get a circular orbit. The formula for the magnitude of the vector is $v= \frac{G \cdot m_2}{r}$
+
+### Step 2 - Implementation of the almighty orbital velocity
+
+In the code below we have a foreach loop in a foreach lopp which calcuclates the initial velocity for every planet by considering the other planets affect on it.
+
+```csharp
+foreach (Planet p1 in planets)
+        {
+            foreach (Planet p2 in planets)
+            {
+                if (!p1.Equals(p2))
+                {
+                    float r = Vector3.Distance(p1.getPosition(), p2.getPosition());
+                    p1.gObject.transform.LookAt(p2.gObject.transform);
+                    p1.gObject.GetComponent<Rigidbody>().velocity += p1.gObject.transform.right * Mathf.Sqrt((G * p2.mass) / r);
+                }
+            }
+```csharp
+
+
