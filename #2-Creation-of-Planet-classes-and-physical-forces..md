@@ -80,7 +80,7 @@ In order to achieve the oribatal velocity of the planets one can go about this i
 
 ### Step 2 - Implementation of the almighty orbital velocity
 
-In the code below we have a foreach loop in a foreach lopp which calcuclates the initial velocity for every planet by considering the other planets affect on it.
+In the code below we have a foreach loop in a foreach lopp which calcuclates the initial velocity for every planet by considering the other planets affect on it. By also using the LookAt method we get the perpendicular vector of the planets which is affecting the current planets velocity.
 
 ```csharp
 foreach (Planet p1 in planets)
