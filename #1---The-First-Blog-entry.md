@@ -1,16 +1,5 @@
 # The first entry - Or what are we even doing?
 
-## Scale of the Universe
-
-You might be aware space is vast and empyty and that we, on a pale blue dot
-orbiting a giant ball of gas and flames are relativley insignificant. This is at
-least one of the observations we made when we first started simulating the solar
-system.
-
-In practice this menas that when we try simulate the solar system theres a lot of
-empty space to simulate with the intresting parts of the simulation begin few and
-far between.
-
 ## Step 1 - Gather data
 
 The first step in simulating something is to understand what you're going to simulate.
@@ -60,10 +49,5 @@ Neptune should be over an aditional 1600 solar radiuses further out.
 While it would be a more accurate simulation to have the planets be so far away it
 would be tremendously boring to watch (you would have to wait for a 165 years for
 Neptune to complete one orbit). So, in order to create something as interesting as
-the Pitch Drop experiment we decided to keep
-
-A problem that came up during the creation of the inital version was the following:
-
-![image](https://user-images.githubusercontent.com/52171526/155838610-3d616323-35ec-4854-85f9-600471e77cf7.png)
-![image](https://user-images.githubusercontent.com/52171526/158204234-30598cbb-31c2-4924-b394-40bd85e1b12a.png)
-
+the Pitch Drop experiment we decided to keep the distance between the planets to
+unrealistic but more visually interesting.
