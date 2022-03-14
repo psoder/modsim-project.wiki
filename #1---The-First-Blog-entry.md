@@ -65,3 +65,5 @@ the Pitch Drop experiment we decided to keep
 A problem that came up during the creation of the inital version was the following:
 
 ![image](https://user-images.githubusercontent.com/52171526/155838610-3d616323-35ec-4854-85f9-600471e77cf7.png)
+![image](https://user-images.githubusercontent.com/52171526/158204234-30598cbb-31c2-4924-b394-40bd85e1b12a.png)
+
