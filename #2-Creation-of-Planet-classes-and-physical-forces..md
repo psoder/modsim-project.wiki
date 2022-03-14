@@ -94,6 +94,6 @@ foreach (Planet p1 in planets)
                     p1.gObject.GetComponent<Rigidbody>().velocity += p1.gObject.transform.right * Mathf.Sqrt((G * p2.mass) / r);
                 }
             }
-```csharp
+```
 
 
