@@ -40,12 +40,38 @@ public class Planet
 }
 ```
 
-By doing so we now have the data of a planet structured, which can be accesed through the planet class fields. These include:
-- gObject; (Reference to the GameObject of the planet) 
+By doing so we now have the data of a planet structured, which can be accessed through the planet class fields. These include:
+- gObject (Reference to the GameObject of the planet) 
 - Velocity (Reference to the orbital velocity of the planet)
 - EqVelocity (Reference to the Equatiorial rotation velocity)
 - Inclination (Reference to the Orbital inclination to the sun equator)
 - Tilt (Reference to the Axial tilt)
 - mass (Reference to the mass of the planet)
 
-## 
+## Applying gravitational force
+
+### Step 1 - What is gravitational force?
+Gravitational force is the force which makes bodys with mass attract to each other. In order to apply and simulate this attraction among the planets, one can use "Newton's theory of gravition: $F=G \frac{m_1 \cdot m_2}{r^2}$.
+
+### Step 2 - How we apply the gravitational force
+The sun has the greatest gravitational force on all the planets, but the other planets still affects each other by applying their own gravitational force. This made us decide on using one script to affect a planet gravitational force by adding all of the other planets. This can be seen below, where a foreach loop in a for each loop is used to apply all of the planets (except oneself) gravitational force on each planet:
+  
+```csharp
+foreach (Planet p1 in planets)
+        {
+            foreach (Planet p2 in planets)
+            {
+                if (!p1.Equals(p2))
+                {
+                    float r = Vector3.Distance(p1.getPosition(), p2.getPosition());
+
+                    p1.gObject.GetComponent<Rigidbody>().AddForce((p2.getPosition() - p1.getPosition()).normalized * (G * (p1.mass * p2.mass) / (r * r)));
+                }
+            }
+        }
+```
+This result in all of the planets accelerating towards the sun.
+
+### Setting the initial velocity to get a orbit.
+
+In order to not have a 
